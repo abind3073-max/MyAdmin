@@ -1,1 +1,9 @@
-
+{
+  "appId": "com.myadmin.app",
+  "appName": "My Admin",
+  "webDir": "www",
+  "server": {
+    "url": "https://abhishekadmin.rf.gd/admin/",
+    "cleartext": false
+  }
+}
