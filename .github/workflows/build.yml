@@ -33,9 +33,11 @@ jobs:
           mkdir -p www
           echo '<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"></head><body><h3>My Admin</h3><script>location.replace("https://abhishekadmin.rf.gd/admin/");</script></body></html>' > www/index.html
 
+          - name: Add Android Platform
+        run: npx cap add android
+
       - name: Sync Android
-        run: |
-          npx cap sync android
+        run: npx cap sync android
 
       - name: Build APK
         run: |
